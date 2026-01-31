@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp25\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B32FA26C-354A-4EDB-9B60-184AB37AB7D7}|ConsoleApp25\\ConsoleApp25.csproj|c:\\users\\tural\\onedrive\\desktop\\c#\\consoleapp25\\consoleapp25\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B32FA26C-354A-4EDB-9B60-184AB37AB7D7}|ConsoleApp25\\ConsoleApp25.csproj|solutionrelative:consoleapp25\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B32FA26C-354A-4EDB-9B60-184AB37AB7D7}|ConsoleApp25\\ConsoleApp25.csproj|c:\\users\\tural\\onedrive\\desktop\\c#\\consoleapp25\\consoleapp25\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B32FA26C-354A-4EDB-9B60-184AB37AB7D7}|ConsoleApp25\\ConsoleApp25.csproj|solutionrelative:consoleapp25\\bankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B32FA26C-354A-4EDB-9B60-184AB37AB7D7}|ConsoleApp25\\ConsoleApp25.csproj|c:\\users\\tural\\onedrive\\desktop\\c#\\consoleapp25\\consoleapp25\\inputhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B32FA26C-354A-4EDB-9B60-184AB37AB7D7}|ConsoleApp25\\ConsoleApp25.csproj|solutionrelative:consoleapp25\\inputhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InputHelper.cs",
+              "DocumentMoniker": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp25\\ConsoleApp25\\InputHelper.cs",
+              "RelativeDocumentMoniker": "ConsoleApp25\\InputHelper.cs",
+              "ToolTip": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp25\\ConsoleApp25\\InputHelper.cs",
+              "RelativeToolTip": "ConsoleApp25\\InputHelper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T10:11:02.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BankAccount.cs",
+              "DocumentMoniker": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp25\\ConsoleApp25\\BankAccount.cs",
+              "RelativeDocumentMoniker": "ConsoleApp25\\BankAccount.cs",
+              "ToolTip": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp25\\ConsoleApp25\\BankAccount.cs",
+              "RelativeToolTip": "ConsoleApp25\\BankAccount.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T09:57:11.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp25\\ConsoleApp25\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp25\\Program.cs",
+              "ToolTip": "C:\\Users\\tural\\OneDrive\\Desktop\\C#\\ConsoleApp25\\ConsoleApp25\\Program.cs*",
+              "RelativeToolTip": "ConsoleApp25\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T09:56:23.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
